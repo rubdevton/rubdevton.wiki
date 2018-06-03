@@ -32,6 +32,9 @@ We don't need to log in as root ever again, so we might as well close this attac
 2. Change the PermitRootLogin option to: `PermitRootLogin no`
 3. Restart the SSH service to apply changes: `sudo systemctl restart ssh`
 
+### Update and upgrade packages
+1. Update the packages list: `sudo apt update`
+2. Upgrade the packages: `sudo apt upgrade`
 
 ## Additional Setup
 The following are completely optional and have very little effect on anything, really.
