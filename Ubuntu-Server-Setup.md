@@ -23,7 +23,7 @@ These steps assume you have a valid SSH public key and its corresponding private
 Password authentication is a joke compared to key authentication. Let's get rid of it.
 1. Open the SSH daemon configuration file: `sudo vim /etc/ssh/sshd_config`
 2. Find the following line: `#PasswordAuthentication yes`
-3. Uncomment it and change it to "no": `PasswordAuthentication no`
+3. Uncomment it if needed and change its value to "no": `PasswordAuthentication no`
 4. Restart the SSH service to apply changes: `sudo systemctl restart ssh`
 
 ### Disable root login
