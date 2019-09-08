@@ -24,13 +24,13 @@ Password authentication is a joke compared to key authentication. Let's get rid 
 1. Open the SSH daemon configuration file: `sudo vim /etc/ssh/sshd_config`
 2. Find the following line: `#PasswordAuthentication yes`
 3. Uncomment it if needed and change its value to "no": `PasswordAuthentication no`
-4. Restart the SSH service to apply changes: `sudo systemctl restart ssh`
+4. Restart the SSH service to apply changes: `sudo systemctl restart sshd`
 
 ### Disable root login
 We don't need to log in as root ever again, so we might as well close this attack vector.
 1. Open the SSH daemon configuration file: `sudo vim /etc/ssh/sshd_config`
 2. Change the PermitRootLogin option to: `PermitRootLogin no`
-3. Restart the SSH service to apply changes: `sudo systemctl restart ssh`
+3. Restart the SSH service to apply changes: `sudo systemctl restart sshd`
 
 ### Update and upgrade packages
 1. Update the packages list: `sudo apt update`
